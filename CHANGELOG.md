@@ -1,3 +1,5 @@
+## [1.21.3](https://github.com/RouHim/binvec/compare/1.21.2...1.21.3) (2026-12-20)
+
 ## [1.21.2](https://github.com/RouHim/binvec/compare/1.21.1...1.21.2) (2026-12-08)
 
 ## [1.21.1](https://github.com/RouHim/binvec/compare/1.21.0...1.21.1) (2026-11-18)
